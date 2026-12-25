@@ -1,0 +1,24 @@
+
+# Database credentials
+config/settings.ini
+.env
+
+# Raw input data
+data/incoming/*.csv
+
+# Generated output
+output/*.csv
+
+# Logs
+logs/*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local databases
+*.db
+
+# Virtual environment
+venv/
+.venv/
